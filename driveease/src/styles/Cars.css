@@ -1,0 +1,388 @@
+
+/* Main Cars Section */
+.cars-section {
+  padding: 100px 0;
+  background-color: #ffffff;
+}
+
+.cars-container {
+  width: 90%;
+  max-width: 1250px;
+  margin: auto;
+}
+
+/* Section Heading */
+.cars-heading {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 55px;
+}
+
+.section-tag {
+  display: inline-block;
+  color: #2563eb;
+  background: #eaf0ff;
+  padding: 9px 15px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.cars-heading h2 {
+  font-size: 43px;
+  color: #10243a;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.cars-heading h2 span {
+  display: block;
+  color: #2563eb;
+}
+
+.cars-heading p {
+  color: #64748b;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* Car Grid */
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.car-card {
+  border: 1px solid #e8edf4;
+  border-radius: 16px;
+  overflow: hidden;
+  background: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(16, 36, 58, 0.1);
+}
+
+.car-image-container {
+  height: 220px;
+  position: relative;
+  overflow: hidden;
+}
+
+.car-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.car-card:hover .car-image-container img {
+  transform: scale(1.06);
+}
+
+.car-category {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: white;
+  color: #2563eb;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Car Details */
+.car-details {
+  padding: 22px;
+}
+
+.car-details > h3 {
+  color: #10243a;
+  font-size: 21px;
+  margin-bottom: 9px;
+}
+
+.car-description {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+  min-height: 42px;
+}
+
+.car-specifications {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 18px 0;
+  margin: 15px 0;
+  border-top: 1px solid #edf0f4;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.car-specifications span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.car-specifications svg {
+  color: #2563eb;
+}
+
+/* Price and Enquiry */
+.car-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.car-price h3 {
+  color: #10243a;
+  font-size: 21px;
+}
+
+.car-price span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.car-book-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  padding: 11px 13px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.car-book-btn:hover {
+  background: #10243a;
+}
+
+/* Compare Checkbox */
+.compare-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  color: #475569;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.compare-checkbox input {
+  width: 17px;
+  height: 17px;
+  accent-color: #2563eb;
+  cursor: pointer;
+}
+
+.compare-checkbox input:disabled {
+  cursor: not-allowed;
+}
+
+.compare-checkbox span {
+  display: none;
+}
+
+/* Comparison Table */
+.comparison-container {
+  margin-top: 65px;
+  padding: 30px;
+  background: #f7f9fc;
+  border-radius: 16px;
+  border: 1px solid #e8edf4;
+}
+
+.comparison-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.comparison-heading h3 {
+  font-size: 25px;
+  color: #10243a;
+  margin-top: 12px;
+}
+
+.clear-compare {
+  border: 1px solid #d7deea;
+  background: white;
+  color: #2563eb;
+  padding: 10px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.comparison-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  min-width: 450px;
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 17px;
+  text-align: left;
+  border-bottom: 1px solid #e8edf4;
+  font-size: 13px;
+}
+
+.comparison-table th {
+  background: #10243a;
+  color: white;
+}
+
+.comparison-table td:first-child {
+  font-weight: 600;
+  color: #10243a;
+}
+
+.comparison-table td {
+  color: #64748b;
+}
+
+.comparison-note {
+  color: #64748b;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+/* Services */
+.services-content {
+  padding-top: 110px;
+}
+
+.services-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.services-heading h2 {
+  font-size: 35px;
+  color: #10243a;
+  margin-top: 18px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.service-card {
+  padding: 30px;
+  border: 1px solid #e8edf4;
+  border-radius: 14px;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  border-color: #2563eb;
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(16, 36, 58, 0.07);
+}
+
+.service-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf0ff;
+  color: #2563eb;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  color: #10243a;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Tablet */
+@media (max-width: 950px) {
+  .cars-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .cars-section {
+    padding: 65px 0;
+  }
+
+  .cars-container {
+    width: 92%;
+  }
+
+  .cars-heading h2 {
+    font-size: 32px;
+  }
+
+  .cars-grid,
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .car-image-container {
+    height: 230px;
+  }
+
+  .comparison-container {
+    padding: 17px;
+    margin-top: 40px;
+  }
+
+  .comparison-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .comparison-heading h3 {
+    font-size: 21px;
+  }
+
+  .services-content {
+    padding-top: 75px;
+  }
+
+  .services-heading h2 {
+    font-size: 28px;
+  }
+}
